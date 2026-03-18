@@ -1,0 +1,181 @@
+﻿<Window
+    x:Class="Wiki.Views.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="clr-namespace:Wiki.ViewModels"
+    Title="Wiki del Juego - ACCESO RESTRINGIDO"
+    Width="1000"
+    Height="700"
+    Background="#000000"
+    FontFamily="Consolas">
+    <Window.DataContext>
+        <vm:MainViewModel />
+    </Window.DataContext>
+
+    <Window.Resources>
+        <Style TargetType="TabItem">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TabItem">
+                        <Border
+                            x:Name="Border"
+                            Margin="2,0"
+                            BorderBrush="#39FF14"
+                            BorderThickness="1,1,1,0">
+                            <ContentPresenter
+                                x:Name="ContentSite"
+                                Margin="12,5"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                ContentSource="Header" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="Border" Property="Background" Value="#153315" />
+                                <Setter Property="Foreground" Value="#39FF14" />
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="False">
+                                <Setter TargetName="Border" Property="Background" Value="#050505" />
+                                <Setter Property="Foreground" Value="#1A7A0A" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="ScrollBar">
+            <Setter Property="Background" Value="Black" />
+            <Setter Property="Width" Value="10" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ScrollBar">
+                        <Grid x:Name="Bg" Background="Black">
+                            <Track x:Name="PART_Track" IsDirectionReversed="true">
+                                <Track.Thumb>
+                                    <Thumb>
+                                        <Thumb.Template>
+                                            <ControlTemplate TargetType="Thumb">
+                                                <Border Background="#39FF14" CornerRadius="0" />
+                                            </ControlTemplate>
+                                        </Thumb.Template>
+                                    </Thumb>
+                                </Track.Thumb>
+                            </Track>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="15">
+        <TabControl
+            Background="#050505"
+            BorderBrush="#39FF14"
+            BorderThickness="1">
+
+            <TabItem Header="DB_ENEMIGOS">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="280" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <Border BorderBrush="#39FF14" BorderThickness="0,0,1,0">
+                        <ListBox
+                            x:Name="ListaUI"
+                            Margin="5"
+                            Background="Black"
+                            BorderThickness="0"
+                            DisplayMemberPath="Name"
+                            FontSize="18"
+                            Foreground="#39FF14"
+                            ItemsSource="{Binding ListaEnemigos}" />
+                    </Border>
+
+                    <ScrollViewer
+                        Grid.Column="1"
+                        Margin="25"
+                        DataContext="{Binding SelectedItem, ElementName=ListaUI}"
+                        HorizontalScrollBarVisibility="Disabled"
+                        VerticalScrollBarVisibility="Hidden">
+                        <StackPanel>
+                            <TextBlock
+                                FontSize="36"
+                                FontWeight="Bold"
+                                Foreground="#39FF14"
+                                Text="{Binding Name}" />
+
+                            <Border
+                                Margin="0,15"
+                                Padding="10"
+                                Background="#153315"
+                                BorderBrush="#39FF14"
+                                BorderThickness="1">
+                                <TextBlock
+                                    FontSize="16"
+                                    Foreground="White"
+                                    Text="{Binding Description}"
+                                    TextWrapping="Wrap" />
+                            </Border>
+
+                            <TextBlock
+                                Margin="0,10,0,5"
+                                FontSize="18"
+                                FontWeight="Bold"
+                                Foreground="#39FF14"
+                                Text="&gt; HABILIDADES_DE_COMBATE:" />
+
+                            <ItemsControl ItemsSource="{Binding Abilities}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Button
+                                            Background="Transparent"
+                                            BorderThickness="0"
+                                            Command="{Binding DataContext.AbrirDetalleHabilidadCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                            CommandParameter="{Binding}">
+
+                                            <Button.Template>
+                                                <ControlTemplate TargetType="Button">
+                                                    <Border
+                                                        x:Name="nodo"
+                                                        Padding="8,4"
+                                                        Background="#050505"
+                                                        BorderBrush="#39FF14"
+                                                        BorderThickness="1">
+                                                        <TextBlock
+                                                            FontFamily="Consolas"
+                                                            FontSize="15"
+                                                            Foreground="#39FF14"
+                                                            Text="{Binding Nombre, StringFormat='[ ANALYSIS: {0} ]'}" />
+                                                    </Border>
+                                                    <ControlTemplate.Triggers>
+                                                        <Trigger Property="IsMouseOver" Value="True">
+                                                            <Setter TargetName="nodo" Property="Background" Value="#153315" />
+                                                        </Trigger>
+                                                    </ControlTemplate.Triggers>
+                                                </ControlTemplate>
+                                            </Button.Template>
+                                        </Button>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="DATOS_SUJETO">
+                <Grid>
+                    <TextBlock
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        FontSize="20"
+                        Foreground="#39FF14"
+                        Text="[ ACCESO DENEGADO: CARGANDO MECÁNICAS... ]" />
+                </Grid>
+            </TabItem>
+
+        </TabControl>
+    </Grid>
+</Window>

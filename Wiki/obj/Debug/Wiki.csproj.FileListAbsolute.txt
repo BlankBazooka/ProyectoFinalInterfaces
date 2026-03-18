@@ -1,0 +1,8 @@
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\Wiki.csproj.AssemblyReference.cache
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\Views\DetalleHabilidad.baml
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\Views\DetalleHabilidad.g.cs
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\Views\MainWindow.g.cs
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\App.g.cs
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\Wiki_MarkupCompile.cache
+C:\Users\carus\source\repos\ProyecteKanban\Wiki\Wiki\obj\Debug\Wiki_MarkupCompile.lref
