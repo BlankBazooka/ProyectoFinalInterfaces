@@ -1,0 +1,111 @@
+﻿<Window
+    x:Class="Wiki.Views.RegisterWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="REGISTRO DE NUEVO SUJETO"
+    Width="400"
+    Height="500"
+    AllowsTransparency="True"
+    Background="#000000"
+    FontFamily="Consolas"
+    WindowStartupLocation="CenterScreen"
+    WindowStyle="None">
+
+    <Border
+        Margin="10"
+        BorderBrush="#39FF14"
+        BorderThickness="2">
+        <Border.Effect>
+            <DropShadowEffect
+                BlurRadius="15"
+                Opacity="0.5"
+                ShadowDepth="0"
+                Color="#39FF14" />
+        </Border.Effect>
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock
+                Grid.Row="0"
+                Margin="0,10"
+                HorizontalAlignment="Center"
+                FontSize="18"
+                Foreground="#39FF14"
+                Text="[ REGISTRO DE CREDENCIALES ]" />
+
+            <StackPanel Grid.Row="1" VerticalAlignment="Center">
+                <TextBlock
+                    Margin="0,0,0,5"
+                    Foreground="#39FF14"
+                    Text="&gt; NUEVO USUARIO:" />
+                <TextBox
+                    x:Name="txtUsername"
+                    Padding="5"
+                    Background="#050505"
+                    BorderBrush="#39FF14"
+                    CaretBrush="#39FF14"
+                    Foreground="#39FF14" />
+
+                <TextBlock
+                    Margin="0,20,0,5"
+                    Foreground="#39FF14"
+                    Text="&gt; CONTRASEÑA:" />
+                <PasswordBox
+                    x:Name="txtPassword"
+                    Padding="5"
+                    Background="#050505"
+                    BorderBrush="#39FF14"
+                    CaretBrush="#39FF14"
+                    Foreground="#39FF14" />
+
+                <TextBlock
+                    Margin="0,20,0,5"
+                    Foreground="#39FF14"
+                    Text="&gt; CONFIRMAR CONTRASEÑA:" />
+                <PasswordBox
+                    x:Name="txtConfirmPassword"
+                    Padding="5"
+                    Background="#050505"
+                    BorderBrush="#39FF14"
+                    CaretBrush="#39FF14"
+                    Foreground="#39FF14" />
+
+                <TextBlock
+                    x:Name="lblMessage"
+                    Margin="0,15"
+                    HorizontalAlignment="Center"
+                    FontSize="12"
+                    Foreground="#39FF14"
+                    Text=""
+                    TextWrapping="Wrap"
+                    Visibility="Collapsed" />
+            </StackPanel>
+
+            <StackPanel Grid.Row="2" Margin="0,0,0,10">
+                <Button
+                    x:Name="btnRegister"
+                    Height="40"
+                    Margin="0,0,0,10"
+                    Background="#050505"
+                    BorderBrush="#39FF14"
+                    Click="btnRegister_Click"
+                    Content="[ CREAR CUENTA ]"
+                    Cursor="Hand"
+                    Foreground="#39FF14" />
+
+                <Button
+                    Height="30"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Click="btnBack_Click"
+                    Content="[ VOLVER AL LOGIN ]"
+                    Cursor="Hand"
+                    Foreground="#1A7A0A" />
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

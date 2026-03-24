@@ -1,14 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using Newtonsoft.Json;
 
 namespace Wiki.Models
 {
     public class HabilidadEnemigo
     {
+        [JsonProperty("nombre")]
         public string Nombre { get; set; }
+
+        [JsonProperty("descripcionDetallada")]
         public string DescripcionDetallada { get; set; }
     }
 }

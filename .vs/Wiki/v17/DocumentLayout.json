@@ -3,52 +3,88 @@
   "WorkspaceRootPath": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\views\\playerskillsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\playerskillsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\views\\playerskillsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\playerskillsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\viewmodels\\playerskillsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\viewmodels\\playerskillsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\helpers\\rutaimagenconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\helpers\\rutaimagenconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\viewmodels\\datossujetoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\viewmodels\\datossujetoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\models\\habilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\models\\habilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\models\\habilidadenemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\models\\habilidadenemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\views\\detallehabilidad.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\detallehabilidad.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\detallehabilidad.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\views\\detallehabilidad.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\detallehabilidad.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\detallehabilidad.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\models\\habilidadenemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\models\\habilidadenemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|c:\\users\\carus\\source\\repos\\proyectekanban\\wiki\\wiki\\models\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\models\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\models\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\models\\habilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\models\\habilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\helpers\\rutaimagenconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\helpers\\rutaimagenconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\datossujetoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\datossujetoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\datossujetoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\datossujetoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\wiki\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E006857-E7E5-464D-9105-0F75553DD149}|Wiki\\Wiki.csproj|solutionrelative:wiki\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,7 +94,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 20,
           "Children": [
             {
               "$type": "Bookmark",
@@ -70,156 +106,250 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PlayerSkillsView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\PlayerSkillsView.xaml.cs",
-              "RelativeDocumentMoniker": "Wiki\\Views\\PlayerSkillsView.xaml.cs",
-              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\PlayerSkillsView.xaml.cs",
-              "RelativeToolTip": "Wiki\\Views\\PlayerSkillsView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Wiki\\Views\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "Wiki\\Views\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCMAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T10:14:12.704Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T16:43:23.188Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PlayerSkillsView.xaml",
-              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\PlayerSkillsView.xaml",
-              "RelativeDocumentMoniker": "Wiki\\Views\\PlayerSkillsView.xaml",
-              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\PlayerSkillsView.xaml",
-              "RelativeToolTip": "Wiki\\Views\\PlayerSkillsView.xaml",
+              "DocumentIndex": 13,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "Wiki\\Views\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\RegisterWindow.xaml",
+              "RelativeToolTip": "Wiki\\Views\\RegisterWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-18T10:12:01.678Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T16:43:20.547Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\App.xaml",
+              "RelativeDocumentMoniker": "Wiki\\App.xaml",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\App.xaml",
+              "RelativeToolTip": "Wiki\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-23T16:34:58.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\App.config",
+              "RelativeDocumentMoniker": "Wiki\\App.config",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\App.config",
+              "RelativeToolTip": "Wiki\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-23T16:34:56.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "Wiki\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Services\\ApiService.cs",
+              "RelativeToolTip": "Wiki\\Services\\ApiService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwDUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T16:33:35.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Wiki\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Wiki\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T16:32:44.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Wiki\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Wiki\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-23T16:32:38.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Wiki\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\Usuario.cs",
+              "RelativeToolTip": "Wiki\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T16:32:15.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\UserSession.cs",
+              "RelativeDocumentMoniker": "Wiki\\Models\\UserSession.cs",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\UserSession.cs",
+              "RelativeToolTip": "Wiki\\Models\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T16:31:53.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "RutaImagenConverter.cs",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Helpers\\RutaImagenConverter.cs",
               "RelativeDocumentMoniker": "Wiki\\Helpers\\RutaImagenConverter.cs",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Helpers\\RutaImagenConverter.cs",
               "RelativeToolTip": "Wiki\\Helpers\\RutaImagenConverter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T10:04:56.637Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-19T09:11:36.06Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PlayerSkillsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\ViewModels\\PlayerSkillsViewModel.cs",
-              "RelativeDocumentMoniker": "Wiki\\ViewModels\\PlayerSkillsViewModel.cs",
-              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\ViewModels\\PlayerSkillsViewModel.cs",
-              "RelativeToolTip": "Wiki\\ViewModels\\PlayerSkillsViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "DatosSujetoView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DatosSujetoView.xaml.cs",
+              "RelativeDocumentMoniker": "Wiki\\Views\\DatosSujetoView.xaml.cs",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DatosSujetoView.xaml.cs",
+              "RelativeToolTip": "Wiki\\Views\\DatosSujetoView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T09:58:02.376Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-19T09:07:36.373Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 19,
+              "Title": "DatosSujetoView.xaml",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DatosSujetoView.xaml",
+              "RelativeDocumentMoniker": "Wiki\\Views\\DatosSujetoView.xaml",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DatosSujetoView.xaml",
+              "RelativeToolTip": "Wiki\\Views\\DatosSujetoView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T09:07:18.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatosSujetoView.cs",
+              "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\ViewModels\\DatosSujetoView.cs",
+              "RelativeDocumentMoniker": "Wiki\\ViewModels\\DatosSujetoView.cs",
+              "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\ViewModels\\DatosSujetoView.cs",
+              "RelativeToolTip": "Wiki\\ViewModels\\DatosSujetoView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:53:22.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "Wiki\\Views\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\MainWindow.xaml.cs",
               "RelativeToolTip": "Wiki\\Views\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T09:30:43.739Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T09:30:43.739Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 4,
               "Title": "DetalleHabilidad.xaml.cs",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DetalleHabilidad.xaml.cs",
               "RelativeDocumentMoniker": "Wiki\\Views\\DetalleHabilidad.xaml.cs",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DetalleHabilidad.xaml.cs",
               "RelativeToolTip": "Wiki\\Views\\DetalleHabilidad.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwDAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T08:03:46.022Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T08:03:46.022Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 3,
               "Title": "DetalleHabilidad.xaml",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DetalleHabilidad.xaml",
               "RelativeDocumentMoniker": "Wiki\\Views\\DetalleHabilidad.xaml",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\DetalleHabilidad.xaml",
               "RelativeToolTip": "Wiki\\Views\\DetalleHabilidad.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-18T08:03:30.441Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T08:03:30.441Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "HabilidadEnemigo.cs",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\HabilidadEnemigo.cs",
               "RelativeDocumentMoniker": "Wiki\\Models\\HabilidadEnemigo.cs",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\HabilidadEnemigo.cs",
               "RelativeToolTip": "Wiki\\Models\\HabilidadEnemigo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T07:58:22.408Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T07:58:22.408Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Wiki\\Views\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Views\\MainWindow.xaml",
               "RelativeToolTip": "Wiki\\Views\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-18T06:58:40.745Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T06:58:40.745Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "MainViewModel.cs",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\ViewModels\\MainViewModel.cs",
               "RelativeDocumentMoniker": "Wiki\\ViewModels\\MainViewModel.cs",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\ViewModels\\MainViewModel.cs",
               "RelativeToolTip": "Wiki\\ViewModels\\MainViewModel.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAIwBEAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAA9wBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-18T06:56:03.614Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "Habilidades.cs",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\Habilidades.cs",
               "RelativeDocumentMoniker": "Wiki\\Models\\Habilidades.cs",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\Habilidades.cs",
               "RelativeToolTip": "Wiki\\Models\\Habilidades.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T06:54:21.059Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T06:54:21.059Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 6,
               "Title": "Enemy.cs",
               "DocumentMoniker": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\Enemy.cs",
               "RelativeDocumentMoniker": "Wiki\\Models\\Enemy.cs",
               "ToolTip": "C:\\Users\\carus\\source\\repos\\ProyecteKanban\\Wiki\\Wiki\\Models\\Enemy.cs",
               "RelativeToolTip": "Wiki\\Models\\Enemy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T06:53:17.425Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T06:53:17.425Z"
             }
           ]
         },

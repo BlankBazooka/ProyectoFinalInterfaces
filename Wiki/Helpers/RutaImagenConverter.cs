@@ -8,8 +8,10 @@ namespace Wiki.Helpers
     {
         public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
         {
-            if (value == null) return null;
-            return $"pack://application:,,,/images/{value}";
+            string nombreImagen = value as string;
+            if (string.IsNullOrWhiteSpace(nombreImagen)) return null;
+
+            return $"pack://application:,,,/images/{nombreImagen}";
         }
 
         public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)

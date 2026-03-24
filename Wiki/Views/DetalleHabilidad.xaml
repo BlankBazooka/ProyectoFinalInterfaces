@@ -87,7 +87,6 @@
                             x:Name="ImgEnemigo"
                             HorizontalAlignment="Center"
                             VerticalAlignment="Center"
-                            RenderOptions.BitmapScalingMode="NearestNeighbor"
                             Stretch="Uniform" />
                     </Grid>
                 </Border>
